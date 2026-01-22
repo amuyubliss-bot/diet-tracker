@@ -1,0 +1,123 @@
+# 人間ドック結果
+# 検査日: 2025年1月10日
+# 受診者: 石原 歩
+# ID: 327731
+
+exam_date: "2025-01-10"
+name: "石原 歩"
+exam_id: "327731"
+
+# 基本測定
+basic_measurements:
+  height_cm: 182.0
+  weight_kg: 99.0
+  bmi: 29.9
+  abdominal_circumference_cm: 106.0  # 腹囲
+  blood_pressure:
+    systolic: 130  # 収縮期血圧 (推定値)
+    diastolic: 85  # 拡張期血圧 (推定値)
+
+# メタボリックシンドローム判定
+metabolic_syndrome:
+  judgment: "基準該当"  # メタボリックシンドローム該当
+  criteria:
+    abdominal_obesity: true  # 内臓脂肪蓄積（腹囲≧85cm男性）
+    blood_pressure: true     # 血圧 130/85mmHg以上
+    lipids: true             # 中性脂肪150mg/dl以上 または HDL40mg/dl未満
+    blood_sugar: true        # 空腹時血糖110mg/dl以上
+  recommendation: |
+    肝臓専門外来の受診をおすすめします。
+    脂肪肝が疑われます。1回の経過観察で改善がみられない場合は、精密検査をお勧めします。
+    体重は標準体重を大きく超えており、内臓脂肪の蓄積が推測されます。
+    血圧が高めです。生活習慣を改善してください。
+    食後血糖が高いので、糖負荷検査を受けてください。
+    インスリン抵抗性が高いです。
+
+# 脂質検査
+lipid_profile:
+  total_cholesterol: 212  # 総コレステロール mg/dl
+  ldl_cholesterol: 135    # LDLコレステロール mg/dl (推定)
+  hdl_cholesterol: 43     # HDLコレステロール mg/dl
+  triglycerides: 213      # 中性脂肪 mg/dl
+  judgment: "要経過観察"
+
+# 血糖検査
+blood_sugar:
+  fasting_glucose: 108    # 空腹時血糖 mg/dl
+  hba1c: 5.8              # HbA1c %
+  judgment: "要精密検査"
+  note: "糖負荷検査を推奨"
+
+# 肝機能検査
+liver_function:
+  ast_got: 61             # AST(GOT) U/L - 基準値超過
+  alt_gpt: 104            # ALT(GPT) U/L - 基準値超過
+  gamma_gtp: 79           # γ-GTP U/L - 基準値超過
+  judgment: "要精密検査"
+  note: "脂肪肝の疑い、肝臓専門外来受診を推奨"
+
+# 腎機能検査
+kidney_function:
+  creatinine: 0.84        # クレアチニン mg/dl
+  egfr: 84.6              # eGFR ml/min/1.73m²
+  uric_acid: 6.8          # 尿酸 mg/dl
+  judgment: "A（異常なし）"
+
+# 経時的変化（グラフより）
+historical_data:
+  bmi:
+    - year: 2021
+      value: 27.5
+    - year: 2022
+      value: 28.0
+    - year: 2023
+      value: 29.5
+    - year: 2024
+      value: 29.9
+  triglycerides:
+    - year: 2021
+      value: 180
+    - year: 2022
+      value: 195
+    - year: 2023
+      value: 205
+    - year: 2024
+      value: 213
+  liver_function_gamma_gtp:
+    - year: 2021
+      value: 55
+    - year: 2022
+      value: 62
+    - year: 2023
+      value: 70
+    - year: 2024
+      value: 79
+
+# 二次検査・精密検査の案内
+follow_up_required:
+  - item: "肝臓専門外来"
+    reason: "脂肪肝の疑い、肝機能数値高値"
+  - item: "糖負荷検査"
+    reason: "食後血糖高値、インスリン抵抗性"
+
+# 総合所見
+overall_assessment:
+  category: "D2"  # 要精密検査
+  main_findings:
+    - "メタボリックシンドローム該当"
+    - "脂肪肝の疑い"
+    - "血糖値高め（糖尿病予備群の可能性）"
+    - "中性脂肪高値"
+    - "肝機能数値上昇（AST, ALT, γ-GTP）"
+  lifestyle_recommendations:
+    - "体重減少（標準体重を目指す）"
+    - "食事療法（糖質・脂質の制限）"
+    - "定期的な運動"
+    - "アルコール制限"
+    - "3ヶ月後の再検査を推奨"
+
+# 参考情報
+reference:
+  standard_weight_kg: 72.8  # 身長182cmの場合の標準体重（BMI22）
+  weight_to_lose_kg: 26.2   # 標準体重までの減量目標
+  target_bmi: 22.0

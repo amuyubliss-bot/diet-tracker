@@ -1,0 +1,217 @@
+# 日々のヘルスケア記録
+# iPhoneヘルスケアアプリのスクリーンショットから抽出
+
+records:
+  # 2025年1月6日
+  - date: "2025-01-06"
+    weight_kg: 98.0
+    steps: 2967
+    note: "週平均歩数 4,065歩"
+
+  # 2025年1月7日
+  - date: "2025-01-07"
+    weight_kg: 97.6
+    steps: 11804
+    walking_running_distance_km: 10.3
+    active_energy_kcal: 732
+    resting_energy_kcal: 1849
+    workout_minutes: 87
+    exercise_minutes: 88
+    stand_hours: 12
+    ecg:
+      result: "心房細動"
+      heart_rate: 126
+      time: "01:07"
+      note: "心房細動および高心拍数の兆候。医師への相談推奨"
+
+  # 2025年1月8日
+  - date: "2025-01-08"
+    ecg:
+      result: "心房細動"
+      note: "継続的な心房細動の兆候"
+
+  # 2025年1月9日
+  - date: "2025-01-09"
+    weight_kg: 96.4  # 朝97.2kg→夜96.4kg
+    steps: 10921
+    walking_running_distance_km: 9.0
+    active_energy_kcal: 553
+    resting_energy_kcal: 1911
+    workout:
+      type: "ウォーキング（屋外）"
+      duration_minutes: 52
+      distance_km: 4.91
+      active_calories: 304
+      total_calories: 413
+      avg_heart_rate: 116
+      avg_pace: "10:37/km"
+      location: "上里町"
+
+  # 2025年1月10日
+  - date: "2025-01-10"
+    weight_kg: 96.4
+    note: "人間ドック受診日"
+
+  # 2025年1月11日
+  - date: "2025-01-11"
+    weight_kg: 95.4
+    steps: 8586
+    walking_running_distance_km: 7.1
+    active_energy_kcal: 547
+    resting_energy_kcal: 2032
+    workout_minutes: 53
+
+  # 2025年1月12日
+  - date: "2025-01-12"
+    weight_kg: 95.7
+    steps: 11432
+    walking_running_distance_km: 9.5
+    active_energy_kcal: 865
+    resting_energy_kcal: 1959
+    avg_walking_heart_rate: 125
+    calorie_target:
+      total_consumption: 2579
+      intake_target_low: 900
+      intake_target_high: 1300
+      deficit_target: "1,300〜1,700kcal"
+
+  # 2025年1月13日
+  - date: "2025-01-13"
+    weight_kg: 95.7
+    steps: 8499
+    walking_running_distance_km: 6.8
+    active_energy_kcal: 561
+    resting_energy_kcal: 1829
+    exercise_minutes: 62
+    stand_hours: 8
+
+  # 2025年1月14日
+  - date: "2025-01-14"
+    weight_kg: 94.9
+    steps: 8029
+    walking_running_distance_km: 6.5
+    active_energy_kcal: 540
+    resting_energy_kcal: 1640
+    resting_heart_rate: 63
+    workouts:
+      - type: "ウォーキング"
+        time: "09:16"
+        duration_minutes: 27
+        distance_km: 2.32
+        active_calories: 144
+        total_calories: 202
+        avg_heart_rate: 112
+        avg_pace: "11:56/km"
+      - type: "ウォーキング（屋外）"
+        time: "17:03-17:30"
+        duration_minutes: 26
+        distance_km: 2.23
+        active_calories: 130
+        total_calories: 187
+        avg_heart_rate: 106
+        avg_pace: "12:02/km"
+        location: "上里町"
+
+  # 2025年1月15日
+  - date: "2025-01-15"
+    ecg:
+      - result: "心房細動"
+        time: "00:02"
+        heart_rate: 119
+      - result: "洞調律"
+        time: "14:06"
+        heart_rate: 66
+        note: "正常なリズムに復帰"
+
+  # 2025年1月16日
+  - date: "2025-01-16"
+    weight_kg: 96.1  # 朝96.4kg→夜96.1kg
+    steps: 9833
+    walking_running_distance_km: 5.0
+    active_energy_kcal: 688
+    resting_energy_kcal: 1929
+    workout_minutes: 51
+    stand_minutes: 118
+
+  # 2025年1月17日
+  - date: "2025-01-17"
+    weight_kg: 96.0
+    steps: 4514
+    walking_running_distance_km: 3.5
+    active_energy_kcal: 347
+    resting_energy_kcal: 1823
+    exercise_minutes: 18
+    stand_hours: 9
+    heart_rate: 93
+    walking_speed_kmh: 3.5
+
+  # 2025年1月18日
+  - date: "2025-01-18"
+    weight_kg: 95.6
+    steps: 12072
+    walking_running_distance_km: 9.5
+    active_energy_kcal: 855
+    resting_energy_kcal: 2165
+    floors_climbed: 28
+    exercise_minutes: 36
+    stand_hours: 14
+    body_effort_mets: 4.8
+
+  # 2025年1月19日
+  - date: "2025-01-19"
+    steps: 10612
+    walking_running_distance_km: 8.4
+    active_energy_kcal: 708
+    resting_energy_kcal: 1561
+    floors_climbed: 19
+    exercise_minutes: 32
+    heart_rate: 85
+
+  # 2025年1月20日
+  - date: "2025-01-20"
+    weight_kg: 94.7  # 朝95.6kg→夜94.7kg
+    steps: 12324
+    walking_running_distance_km: 10.5
+    active_energy_kcal: 852
+    resting_energy_kcal: 1447
+    workout_minutes: 50
+    exercise_minutes: 70
+    floors_climbed: 8
+    stand_hours: 14
+    heart_rate: 108
+    walking_heart_rate: 111
+    ecg:
+      - result: "心房細動"
+        time: "22:39"
+        heart_rate: 122
+      - result: "心房細動"
+        time: "22:41"
+        heart_rate: 128
+
+  # 2025年1月21日
+  - date: "2025-01-21"
+    weight_kg: 95.7
+
+# 心電図の注意事項
+ecg_notes: |
+  複数回の心房細動が記録されています。
+  - 1/7, 1/8, 1/15(朝), 1/20(夜)に心房細動の兆候
+  - 1/15(14:06)に洞調律（正常）に復帰確認
+  医師への相談が推奨されています。
+
+# 過去の体重履歴（参考）
+historical_weights:
+  - date: "2023-12-20"
+    weight_kg: 96.0
+  - date: "2024-04-22"
+    weight_kg: 100.0
+  - date: "2024-09-19"
+    weight_kg: 98.4
+  - date: "2024-09-20"
+    weight_kg: 97.7
+  - date: "2024-09-27"
+    weight_kg: 97.8
+  - date: "2024-10-08"
+    weight_kg: 102.8
+  - date: "2025-01-05"
+    weight_kg: 99.5
