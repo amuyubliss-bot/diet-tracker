@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diet-tools"
+version = "0.1.0"
+description = "Diet tracker photo tools"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.0",
+    "osxphotos>=0.68",
+]
+
+[project.scripts]
+diet-photos = "diet_tools.photos:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]

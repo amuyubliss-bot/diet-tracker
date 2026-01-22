@@ -1,0 +1,10 @@
+# 体重記録
+# Claude Codeが自動で追記します
+
+records: []
+# 記録例:
+#   - date: "2025-01-22"
+#     weight_kg: 72.5
+#     time: "07:30"
+#     photo: "photos/weights/2025-01-22.jpg"  # オプション
+#     note: "朝食前"                           # オプション
