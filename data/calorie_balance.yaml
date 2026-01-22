@@ -1,0 +1,267 @@
+# カロリー収支記録
+# 摂取カロリーは食事写真から推測
+# 消費カロリー = 安静時代謝 + 活動消費
+
+records:
+  - date: "2025-01-06"
+    intake:
+      breakfast: 0
+      lunch: 450  # 餃子5個(250) + 野菜スープ(100) + ご飯少量(100)
+      dinner: 0   # 記録なし
+      snack: 0
+      total: 450
+      note: "昼食のみ記録あり"
+    expenditure:
+      resting: 1900  # 推定（体重98kg）
+      active: 200    # 歩数2,967歩から推定
+      total: 2100
+    balance: -1650  # 赤字
+
+  - date: "2025-01-07"
+    intake:
+      breakfast: 500  # 鍋料理（野菜、豆腐、肉）
+      lunch: 0
+      dinner: 550     # いなり寿司3個(300) + 鯖塩焼き(200) + 小鉢(50)
+      snack: 0
+      total: 1050
+    expenditure:
+      resting: 1849
+      active: 732
+      total: 2581
+    balance: -1531
+
+  - date: "2025-01-08"
+    intake:
+      breakfast: 0
+      lunch: 700      # 和食定食：焼き鯖(250) + 煮物(100) + ご飯(250) + 味噌汁(50) + 小鉢(50)
+      dinner: 0       # 記録なし
+      snack: 0
+      total: 700
+      note: "昼食のみ記録あり"
+    expenditure:
+      resting: 1900   # 推定
+      active: 500     # 推定
+      total: 2400
+    balance: -1700
+
+  - date: "2025-01-09"
+    intake:
+      breakfast: 0
+      lunch: 550      # 鍋料理（野菜、豆腐、肉、卵）
+      dinner: 650     # サイゼリヤ：ステーキ(400) + コーンスープ(100) + サラダ(100) + パン(50)
+      snack: 100      # 鍋の残り（締め）
+      total: 1300
+    expenditure:
+      resting: 1911
+      active: 553
+      total: 2464
+    balance: -1164
+
+  - date: "2025-01-10"
+    intake:
+      breakfast: 0    # 人間ドック（絶食）
+      lunch: 500      # 鍋料理（野菜、豆腐、肉）
+      dinner: 0       # 記録なし
+      snack: 0
+      total: 500
+      note: "人間ドック受診日"
+    expenditure:
+      resting: 1900   # 推定
+      active: 400     # 推定
+      total: 2300
+    balance: -1800
+
+  - date: "2025-01-11"
+    intake:
+      breakfast: 0
+      lunch: 550      # 鍋料理（野菜、豆腐、肉、春雨）
+      dinner: 0       # 記録なし
+      snack: 150      # キャベツとわかめのサラダ
+      total: 700
+    expenditure:
+      resting: 2032
+      active: 547
+      total: 2579
+    balance: -1879
+
+  - date: "2025-01-12"
+    intake:
+      breakfast: 400  # 鍋の残り + ご飯
+      lunch: 500      # 鍋料理（野菜、豆腐、肉）+ 卵とじ
+      dinner: 0       # 記録なし
+      snack: 0
+      total: 900
+    expenditure:
+      resting: 1959
+      active: 865
+      total: 2824
+    balance: -1924
+
+  - date: "2025-01-13"
+    intake:
+      breakfast: 500  # 鍋料理（野菜、豆腐、肉、卵）+ 味噌汁
+      lunch: 200      # 野菜炒め（キャベツ中心）
+      dinner: 300     # サラダ + ゆで卵 + 冷奴
+      snack: 0
+      total: 1000
+    expenditure:
+      resting: 1829
+      active: 561
+      total: 2390
+    balance: -1390
+
+  - date: "2025-01-14"
+    intake:
+      breakfast: 0
+      lunch: 0
+      dinner: 500     # 鍋料理 + キャベツわかめサラダ
+      snack: 0
+      total: 500
+      note: "夕方の食事のみ"
+    expenditure:
+      resting: 1640
+      active: 540
+      total: 2180
+    balance: -1680
+
+  - date: "2025-01-15"
+    intake:
+      breakfast: 0
+      lunch: 500      # 鍋料理（野菜、豆腐、肉）
+      dinner: 0       # 記録なし
+      snack: 0
+      total: 500
+    expenditure:
+      resting: 1900   # 推定
+      active: 400     # 推定
+      total: 2300
+    balance: -1800
+
+  - date: "2025-01-16"
+    intake:
+      breakfast: 0
+      lunch: 0
+      dinner: 700     # 餃子8個(400) + 野菜炒め(150) + スープ(100) + 調味料(50)
+      snack: 0
+      total: 700
+    expenditure:
+      resting: 1929
+      active: 688
+      total: 2617
+    balance: -1917
+
+  - date: "2025-01-17"
+    intake:
+      breakfast: 0
+      lunch: 700      # 餃子6個(300) + 野菜炒め(150) + 味噌汁(50) + 冷奴(100) + ご飯(100)
+      dinner: 150     # キャベツわかめサラダ
+      snack: 0
+      total: 850
+    expenditure:
+      resting: 1823
+      active: 347
+      total: 2170
+    balance: -1320
+
+  - date: "2025-01-18"
+    intake:
+      breakfast: 0
+      lunch: 600      # ラーメン（野菜たっぷり）
+      dinner: 800     # 外食（焼肉など）- 推定
+      snack: 100      # バナナ
+      total: 1500
+      note: "外食あり、推定値高め"
+    expenditure:
+      resting: 2165
+      active: 855
+      total: 3020
+    balance: -1520
+
+  - date: "2025-01-19"
+    intake:
+      breakfast: 600  # 鍋料理 + ご飯
+      lunch: 0
+      dinner: 700     # ステーキ + サラダ + ご飯
+      snack: 0
+      total: 1300
+    expenditure:
+      resting: 1561
+      active: 708
+      total: 2269
+    balance: -969
+
+  - date: "2025-01-20"
+    intake:
+      breakfast: 300  # 鍋の残り
+      lunch: 350      # 野菜炒め + 味噌汁 + 酢もずく
+      dinner: 350     # 餃子5個
+      snack: 100      # 豆乳、グレープフルーツジュース
+      total: 1100
+    expenditure:
+      resting: 1447
+      active: 852
+      total: 2299
+    balance: -1199
+
+  - date: "2025-01-21"
+    intake:
+      breakfast: 450  # スクランブルエッグ(200) + ソーセージ(100) + 豆腐(80) + 納豆(50) + めかぶ(10) + もずく(10)
+      lunch: 200      # きのこ卵スープ(100) + 栗(100)
+      dinner: 250     # サラダ(100) + オニオンスープ(80) + めかぶ(10) + ドレッシング(60)
+      snack: 50       # グレープフルーツジュース
+      total: 950
+    expenditure:
+      resting: 1900   # 推定（基礎代謝1091 × 活動係数）
+      active: 500     # 推定
+      total: 2400
+    balance: -1450
+
+  - date: "2025-01-22"
+    intake:
+      breakfast: 180  # バナナ(80) + ヨーグルト(100)
+      lunch: 500      # 餃子6個(300) + ブロッコリー(30) + 冷奴(80) + 納豆(50) + ソース(40)
+      dinner: 0       # 未記録（進行中）
+      snack: 0
+      total: 680
+      note: "昼食まで（進行中）"
+    expenditure:
+      resting: 1900   # 推定
+      active: 500     # 推定
+      total: 2400
+    balance: -1720   # 暫定
+
+# サマリー
+summary:
+  period: "2025-01-06 〜 2025-01-22"
+  total_days: 17
+  average_intake_kcal: 823
+  average_expenditure_kcal: 2429
+  average_deficit_kcal: 1606
+
+  # 目標との比較（1/12のChatGPT相談より）
+  target:
+    daily_intake_low: 900
+    daily_intake_high: 1300
+    daily_deficit_low: 1300
+    daily_deficit_high: 1700
+
+  # 減量実績
+  weight_change:
+    start_date: "2025-01-05"
+    start_weight_kg: 99.5
+    current_date: "2025-01-21"
+    current_weight_kg: 95.1
+    total_loss_kg: 4.4
+    daily_avg_loss_kg: 0.27
+
+  # 理論値との比較
+  # 7,700kcal = 1kg の脂肪
+  # 平均赤字1,606kcal × 16日 = 25,696kcal = 3.34kg（理論値）
+  # 実績4.4kgは水分減少を含む
+
+notes: |
+  - 摂取カロリーは食事写真から推測した概算値
+  - 記録のない食事は0として計算（実際は何か食べている可能性あり）
+  - 消費カロリー = 安静時代謝 + 活動消費（iPhoneヘルスケアより）
+  - データ欠損日は過去平均から推定
+  - 外食日（1/18）は推定値が高め
