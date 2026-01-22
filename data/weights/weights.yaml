@@ -1,10 +1,90 @@
 # 体重記録
-# Claude Codeが自動で追記します
 
-records: []
-# 記録例:
-#   - date: "2025-01-22"
-#     weight_kg: 72.5
-#     time: "07:30"
-#     photo: "photos/weights/2025-01-22.jpg"  # オプション
-#     note: "朝食前"                           # オプション
+records:
+  # 2024年
+  - date: "2024-04-18"
+    weight_kg: 99.9
+    time: "22:42"
+
+  - date: "2024-10-08"
+    weight_kg: 102.8
+    time: "19:00"
+
+  # 2025年1月（ダイエット本格開始）
+  - date: "2025-01-05"
+    weight_kg: 99.5
+    time: "21:33"
+
+  - date: "2025-01-06"
+    weight_kg: 98.0
+    time: "20:39"
+
+  - date: "2025-01-07"
+    weight_kg: 97.6
+    time: "21:20"
+
+  - date: "2025-01-09"
+    weight_kg: 97.2
+    time: "00:23"
+
+  - date: "2025-01-09"
+    weight_kg: 96.4
+    time: "21:37"
+
+  - date: "2025-01-10"
+    weight_kg: 96.4
+    time: "21:52"
+
+  - date: "2025-01-11"
+    weight_kg: 95.4
+    time: "23:09"
+
+  - date: "2025-01-12"
+    weight_kg: 95.7
+    time: "20:50"
+
+  - date: "2025-01-13"
+    weight_kg: 95.7
+    time: "20:42"
+
+  - date: "2025-01-14"
+    weight_kg: 94.9
+    time: "22:29"
+
+  - date: "2025-01-16"
+    weight_kg: 96.4
+    time: "01:54"
+
+  - date: "2025-01-16"
+    weight_kg: 96.1
+    time: "21:54"
+
+  - date: "2025-01-17"
+    weight_kg: 96.0
+    time: "21:33"
+
+  - date: "2025-01-18"
+    weight_kg: 95.6
+    time: "22:45"
+
+  - date: "2025-01-20"
+    weight_kg: 95.6
+    time: "00:16"
+
+  - date: "2025-01-20"
+    weight_kg: 94.7
+    time: "21:53"
+
+  - date: "2025-01-21"
+    weight_kg: 95.7
+    time: "21:53"
+
+  # 1/21 体組成計測定（詳細）
+  - date: "2025-01-21"
+    weight_kg: 95.1
+    time: "21:51"
+    body_composition:
+      visceral_fat_level: 15  # やや高い
+      skeletal_muscle_percent: 29.6  # 標準
+      basal_metabolism_kcal: 1091
+      body_age: 51
