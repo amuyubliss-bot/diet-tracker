@@ -88,3 +88,8 @@ records:
       skeletal_muscle_percent: 29.6  # 標準
       basal_metabolism_kcal: 1091
       body_age: 51
+
+  # 2026年1月
+  - date: "2026-01-22"
+    weight_kg: 94.8
+    time: "16:51"
