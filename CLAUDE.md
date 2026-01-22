@@ -11,7 +11,34 @@ Claude Codeがデータを読み取り、分析、アドバイスを行います
 | 食事記録 | `data/meals/YYYY-MM-DD.md` |
 | 体重記録 | `data/weights/weights.yaml` |
 | 写真 | `data/photos/meals/`, `data/photos/weights/` |
-| レポート | `reports/weekly/`, `reports/monthly/` |
+| レポート・グラフ | `reports/` |
+
+## 日常タスク
+
+### 体重グラフの表示・保存
+「グラフを見せて」「体重の推移をグラフで」と言われたら:
+```bash
+cd /Users/ishiharaayumi/repos/diet-tracker/tools && python3 -m diet_tools.graph save --year 2025
+```
+→ 保存後に `reports/weight_graph_YYYY-MM-DD.png` を読み込んで表示
+
+特定日以降のデータを表示:
+```bash
+cd /Users/ishiharaayumi/repos/diet-tracker/tools && python3 -m diet_tools.graph save --from 2025-01-01
+```
+
+サマリー表示:
+```bash
+cd /Users/ishiharaayumi/repos/diet-tracker/tools && python3 -m diet_tools.graph summary
+```
+
+**グラフの内容:**
+- 青い点: 実測値
+- 緑線: 3日移動平均
+- オレンジ線: 7日移動平均
+- 赤線: 15日移動平均
+- 紫線: 30日移動平均
+- 灰色破線: 目標体重
 
 ## よく聞かれること
 
