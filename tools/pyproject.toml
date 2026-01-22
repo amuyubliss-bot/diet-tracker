@@ -5,15 +5,19 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "diet-tools"
 version = "0.1.0"
-description = "Diet tracker photo tools"
+description = "Diet tracker tools"
 requires-python = ">=3.10"
 dependencies = [
     "click>=8.0",
     "osxphotos>=0.68",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "pandas>=2.0",
 ]
 
 [project.scripts]
 diet-photos = "diet_tools.photos:cli"
+diet-graph = "diet_tools.graph:cli"
 
 [tool.setuptools.packages.find]
 where = ["src"]
