@@ -3,8 +3,8 @@
 
 name: "石原歩"                    # あなたの名前
 height_cm: 182
-start_date: "2025-01-22"    # 開始日
-start_weight_kg: 99.0        # 開始時の体重 (kg)
+start_date: "2026-01-05"    # 開始日
+start_weight_kg: 99.5        # 開始時の体重 (kg)
 target_weight_kg: 73.0       # 目標体重 (kg)
-target_date: "2025-07-22"             # 目標達成予定日（オプション）
+target_date: "2026-07-05"             # 目標達成予定日（6ヶ月後）
 notes: ""                   # メモ（運動目標など）
