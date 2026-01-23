@@ -10,77 +10,77 @@ records:
     weight_kg: 102.8
     time: "19:00"
 
-  # 2025年1月（ダイエット本格開始）
-  - date: "2025-01-05"
+  # 2026年1月（ダイエット本格開始）
+  - date: "2026-01-05"
     weight_kg: 99.5
     time: "21:33"
 
-  - date: "2025-01-06"
+  - date: "2026-01-06"
     weight_kg: 98.0
     time: "20:39"
 
-  - date: "2025-01-07"
+  - date: "2026-01-07"
     weight_kg: 97.6
     time: "21:20"
 
-  - date: "2025-01-09"
+  - date: "2026-01-09"
     weight_kg: 97.2
     time: "00:23"
 
-  - date: "2025-01-09"
+  - date: "2026-01-09"
     weight_kg: 96.4
     time: "21:37"
 
-  - date: "2025-01-10"
+  - date: "2026-01-10"
     weight_kg: 96.4
     time: "21:52"
 
-  - date: "2025-01-11"
+  - date: "2026-01-11"
     weight_kg: 95.4
     time: "23:09"
 
-  - date: "2025-01-12"
+  - date: "2026-01-12"
     weight_kg: 95.7
     time: "20:50"
 
-  - date: "2025-01-13"
+  - date: "2026-01-13"
     weight_kg: 95.7
     time: "20:42"
 
-  - date: "2025-01-14"
+  - date: "2026-01-14"
     weight_kg: 94.9
     time: "22:29"
 
-  - date: "2025-01-16"
+  - date: "2026-01-16"
     weight_kg: 96.4
     time: "01:54"
 
-  - date: "2025-01-16"
+  - date: "2026-01-16"
     weight_kg: 96.1
     time: "21:54"
 
-  - date: "2025-01-17"
+  - date: "2026-01-17"
     weight_kg: 96.0
     time: "21:33"
 
-  - date: "2025-01-18"
+  - date: "2026-01-18"
     weight_kg: 95.6
     time: "22:45"
 
-  - date: "2025-01-20"
+  - date: "2026-01-20"
     weight_kg: 95.6
     time: "00:16"
 
-  - date: "2025-01-20"
+  - date: "2026-01-20"
     weight_kg: 94.7
     time: "21:53"
 
-  - date: "2025-01-21"
+  - date: "2026-01-21"
     weight_kg: 95.7
     time: "21:53"
 
   # 1/21 体組成計測定（詳細）
-  - date: "2025-01-21"
+  - date: "2026-01-21"
     weight_kg: 95.1
     time: "21:51"
     body_composition:
